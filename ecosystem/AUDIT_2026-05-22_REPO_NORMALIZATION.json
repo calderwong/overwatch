@@ -1,0 +1,473 @@
+{
+  "summary": {
+    "source_repo_count": 29,
+    "classified_non_repo_count": 17,
+    "missing_paths": [],
+    "source_repos_not_git": [],
+    "source_repos_not_repo_root": [],
+    "source_repos_missing_readme": [],
+    "source_repos_missing_mit": [],
+    "source_repos_dirty": [
+      {
+        "path": "$HAPA_OVERWATCH_ROOT",
+        "dirty_lines": 67
+      },
+      {
+        "path": "$HAPA_DEV_PROTO_ROOT",
+        "dirty_lines": 1172
+      },
+      {
+        "path": "$HAPA_MLX_STATION_ROOT",
+        "dirty_lines": 27
+      },
+      {
+        "path": "$HAPA_LORE_NODE_ROOT",
+        "dirty_lines": 1
+      },
+      {
+        "path": "$HAPA_WIKI_VIEWER_ROOT",
+        "dirty_lines": 1
+      },
+      {
+        "path": "$HAPA_WIKI_ROOT",
+        "dirty_lines": 66
+      },
+      {
+        "path": "$HAPA_LIVING_COMIC_ROOT",
+        "dirty_lines": 1
+      }
+    ],
+    "ui_readme_screenshot_gap_note": "Static README screenshots now exist for the browser-dashboard/UI repos captured in the 2026-05-22 screenshot pass. Native/Electron/Vite apps that render blank or require runtime launch still need a dedicated runtime screenshot pass; see $HAPA_OVERWATCH_ROOT/ecosystem/REPORT_2026-05-22_REPO_NORMALIZATION.md."
+  },
+  "rows": [
+    {
+      "path": "$HAPA_FRONT_DOOR_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_FRONT_DOOR_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "31bfe59 docs: create Hapa ecosystem front door",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_OVERWATCH_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_OVERWATCH_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 67,
+      "head": "64e1b7c docs: add Hapa master repository to inventory",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_DEV_PROTO_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_DEV_PROTO_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 1172,
+      "head": "a120150 docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_MLX_STATION_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_MLX_STATION_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 27,
+      "head": "0d0bc85 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-mlx-station UI screenshot](docs/assets/screenshots/readme-hapa-mlx-media-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_LLADA_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_LLADA_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "cb54707 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-llada-node UI screenshot](docs/assets/screenshots/readme-hapa-llada-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_LORE_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_LORE_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 1,
+      "head": "1f30c81 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-lore-node UI screenshot](docs/assets/screenshots/readme-hapa-lore-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_OPEN_TASKS_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_OPEN_TASKS_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "abba281 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-open-tasks-node UI screenshot](docs/assets/screenshots/readme-hapa-open-tasks-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_TELEMETRY_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_TELEMETRY_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "10f3ac2 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-telemetry-node UI screenshot](docs/assets/screenshots/readme-hapa-telemetry-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_KEYS_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_KEYS_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "edc27a7 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-keys-node UI screenshot](docs/assets/screenshots/readme-hapa-keys-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_AGENT_REGISTRY_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_AGENT_REGISTRY_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "2a57ffb docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-agent-registry-node UI screenshot](docs/assets/screenshots/readme-hapa-agent-registry-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_CRYPTO_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_CRYPTO_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "66d339c docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-crypto-node UI screenshot](docs/assets/screenshots/readme-hapa-crypto-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_CONSUL_NODE_PROTO_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_CONSUL_NODE_PROTO_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "84f1ab0 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![Consul Node Proto UI screenshot](docs/assets/screenshots/readme-consul-node-proto.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_ANVIL_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_ANVIL_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "c5c02ce docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-anvil-node UI screenshot](docs/assets/screenshots/readme-hapa-anvil-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_LUMINASTEM_STATION_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_LUMINASTEM_STATION_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "345534f docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_AVATAR_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_AVATAR_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "43865f1 docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_OG_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_OG_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "c836762 docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_WIKI_VIEWER_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_WIKI_VIEWER_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 1,
+      "head": "60049f7 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-wiki-viewer UI screenshot](docs/assets/screenshots/readme-hapa-wiki-viewer-static-fallback.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_WIKI_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_WIKI_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 66,
+      "head": "795f187 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![Hapa protocol portal visual](Assets/Visuals/hapa-protocol-portal.png)",
+        "![Hapa operating loop explainer](Assets/Visuals/hapa-operating-loop.svg)"
+      ]
+    },
+    {
+      "path": "$HAPA_CHAT_APP_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_CHAT_APP_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "cf25c65 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-chat-app UI screenshot](docs/assets/screenshots/readme-hapa-chat-app.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_SONG_REGISTRY_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_SONG_REGISTRY_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "28a99e7 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-song-registry UI screenshot](docs/assets/screenshots/readme-hapa-song-registry-static-fallback.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_SPACESHIP_DESKTOP_HIJACK_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_SPACESHIP_DESKTOP_HIJACK_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "5b8d239 docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_LANCE_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_LANCE_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "9072dd8 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-lance-node UI screenshot](docs/assets/screenshots/readme-hapa-lance-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_LIVING_COMIC_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_LIVING_COMIC_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 1,
+      "head": "c830100 docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_JANUS_WORLD_NODE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_JANUS_WORLD_NODE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "5332a50 docs: improve README ecosystem context",
+      "readme_image_refs": [
+        "![hapa-janus-world-node UI screenshot](docs/assets/screenshots/readme-hapa-janus-world-node.png)"
+      ]
+    },
+    {
+      "path": "$HAPA_CULTIVATION_SUITE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_CULTIVATION_SUITE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "60d0399 docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_CYMATICA_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_CYMATICA_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "5502634 docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_CAPSULE_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_CAPSULE_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "77b388d docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_SPEC_SCAFFOLD_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_SPEC_SCAFFOLD_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "fde9369 docs: improve README ecosystem context",
+      "readme_image_refs": []
+    },
+    {
+      "path": "$HAPA_WIKI_GROWTH_AGENT_ROOT",
+      "exists": true,
+      "git": true,
+      "git_top": "$HAPA_WIKI_GROWTH_AGENT_ROOT",
+      "is_repo_root": true,
+      "readme": true,
+      "mit_license": true,
+      "license_file": "LICENSE",
+      "dirty_lines": 0,
+      "head": "2669bb7 docs: improve README ecosystem context",
+      "readme_image_refs": []
+    }
+  ],
+  "classified_non_repos": {
+    "$HAPA_PULSE_PROTO_ROOT": "wrapper; source repo is nested hapa-cultivation-suite",
+    "$HAPA_CYMATICA_PROJECT_ROOT": "wrapper; source repo is nested cymatica",
+    "$HAPA_CAMPFIRE_SEED_ZIPPER_ROOT": "standalone utility launcher; source modules live as adjacent files, not promoted",
+    "$HAPA_CU_ROOT": "ComfyUI runtime/model/data bundle",
+    "$HAPA_MEDIA_SNAPSHOT_ROOT": "media export artifact folder",
+    "$HAPA_HELP_FUND_ROOT": "mixed funding artifact/spec bundle; source repo is nested capsule",
+    "$HAPA_FRONT_DOOR_ROOT-artifacts": "large raw/export artifact archive",
+    "$HAPA_DESKTOP_ROOT/gemy-hapa-project-dragon": "single prose/reference doc only",
+    "$HAPA_FRONT_DOOR_ROOT-dev-campfire-me-starter.rtfd": "macOS RTFD document bundle",
+    "$HAPA_DESKTOP_ROOT/Hapa Song Lyrics": "song/lyrics document archive",
+    "$HAPA_NOTEBOOK_MOD_ROOT": "wrapper; nested open-notebook is third-party fork already git/licensed upstream",
+    "$HAPA_AC_ROOT": "empty placeholder",
+    "$HAPA_DESKTOP_ROOT/Hapa Music.app": "macOS app bundle/launcher artifact",
+    "$HAPA_FRONT_DOOR_ROOT-proto-dev-alpha-oh-hi-m": "single note pointing to hapa-dev-proto",
+    "$HAPA_DESKTOP_ROOT/Launch Hapa Game Node Desktop.app": "macOS app bundle/launcher artifact",
+    "$HAPA_DESKTOP_ROOT/Launch Hapa Dev Proto.app": "macOS app bundle/launcher artifact",
+    "$HAPA_FRONT_DOOR_ROOT-production-runs": "production artifact collection; nested run repo is artifact-oriented and not promoted as source"
+  }
+}

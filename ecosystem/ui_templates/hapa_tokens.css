@@ -1,0 +1,18 @@
+:root {
+  --hapa-bg: #0b1221;
+  --hapa-surface: #161e2e;
+  --hapa-surface-2: #1c263a;
+  --hapa-border: #2d3b55;
+
+  --hapa-text: rgba(255, 255, 255, 0.92);
+  --hapa-text-muted: rgba(255, 255, 255, 0.7);
+
+  --hapa-primary: #4facfe;
+  --hapa-success: #00d68f;
+  --hapa-warning: #ffc800;
+  --hapa-danger: #ff3d3d;
+
+  --hapa-panel-opacity: 1;
+  --hapa-bg-blur-px: 0;
+  --hapa-anim-ms: 280ms;
+}

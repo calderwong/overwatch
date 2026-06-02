@@ -1,0 +1,290 @@
+[
+  {
+    "id": "tc-0001-two-planes",
+    "kind": "media",
+    "title": "TC-0001 — The Two Planes",
+    "subtitle": "Control plane vs truth plane (validation + observability)",
+    "createdAt": 1735890600000,
+    "bundle": {
+      "version": "1.0",
+      "kind": "media",
+      "createdAt": 1735890600000,
+      "inputs": {
+        "cardId": "TC-0001",
+        "teaches": ["HTTP control plane", "Hypercore truth plane"],
+        "invariant": "UI/APIs must not lie; status/stage/progress/error are explicit.",
+        "minRuns": [
+          {
+            "name": "Hapa AG Operator Reality Panel smoke",
+            "cwd": "$HAPA_DEV_PROTO_ROOT",
+            "cmd": "node scripts/test-operator-reality-panel.mjs"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "brief",
+          "name": "Brief",
+          "status": "success",
+          "output": {
+            "notes": "Validates that control-plane automation can discover debug auth and report truthful state."
+          }
+        }
+      ],
+      "assets": [],
+      "outputs": {
+        "tags": ["control_plane", "truth_plane", "validation"],
+        "source": "$HAPA_OVERWATCH_ROOT/ecosystem/TEST_CARD_DECK.md#tc-0001-the-two-planes"
+      }
+    }
+  },
+  {
+    "id": "tc-0002-composite-sigil",
+    "kind": "media",
+    "title": "TC-0002 — The Composite Sigil",
+    "subtitle": "Hub composite IDs + multi-node routing",
+    "createdAt": 1735890600000,
+    "bundle": {
+      "version": "1.0",
+      "kind": "media",
+      "createdAt": 1735890600000,
+      "inputs": {
+        "cardId": "TC-0002",
+        "teaches": ["composite IDs", "single stable endpoint"],
+        "invariant": "Hub returns composite task_id/asset_id and rewrites download_url to the hub.",
+        "minRuns": [
+          {
+            "name": "Hub self-test (copies=2)",
+            "cwd": "$HAPA_MLX_STATION_ROOT",
+            "cmd": "python -m hapa_media_node self-test --base-url http://127.0.0.1:8723 --token <TOKEN> --copies 2 --spawn-nodes 1"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "self_test",
+          "name": "Self-test",
+          "status": "success",
+          "output": {
+            "passSignals": ["exit code 0", "ok==true", ">=2 unique node_id when copies>=2"]
+          }
+        }
+      ],
+      "assets": [],
+      "outputs": {
+        "tags": ["hub", "composite_ids", "routing", "self_test"],
+        "source": "$HAPA_OVERWATCH_ROOT/ecosystem/TEST_CARD_DECK.md#tc-0002-the-composite-sigil"
+      }
+    }
+  },
+  {
+    "id": "tc-0003-token-of-passage",
+    "kind": "media",
+    "title": "TC-0003 — The Token of Passage",
+    "subtitle": "Auth gating + token workflow",
+    "createdAt": 1735890600000,
+    "bundle": {
+      "version": "1.0",
+      "kind": "media",
+      "createdAt": 1735890600000,
+      "inputs": {
+        "cardId": "TC-0003",
+        "teaches": ["Bearer token", "loopback by default"],
+        "invariant": "/health is public; protected endpoints require bearer token.",
+        "minRuns": [
+          {
+            "name": "LLaDA health (unauth)",
+            "cwd": "$HAPA_LLADA_NODE_ROOT",
+            "cmd": "./hapa-llada-node health --base-url http://127.0.0.1:8085"
+          },
+          {
+            "name": "LLaDA capabilities (auth)",
+            "cwd": "$HAPA_LLADA_NODE_ROOT",
+            "cmd": "./hapa-llada-node capabilities --base-url http://127.0.0.1:8085 --token <TOKEN>"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "auth",
+          "name": "Auth",
+          "status": "success",
+          "output": {
+            "notes": "Token resolution priority: --token > env > .node_token."
+          }
+        }
+      ],
+      "assets": [],
+      "outputs": {
+        "tags": ["auth", "tokens", "llada"],
+        "source": "$HAPA_OVERWATCH_ROOT/ecosystem/TEST_CARD_DECK.md#tc-0003-the-token-of-passage"
+      }
+    }
+  },
+  {
+    "id": "tc-0004-warden",
+    "kind": "media",
+    "title": "TC-0004 — The Warden",
+    "subtitle": "Policy gate + parity discipline",
+    "createdAt": 1735890600000,
+    "bundle": {
+      "version": "1.0",
+      "kind": "media",
+      "createdAt": 1735890600000,
+      "inputs": {
+        "cardId": "TC-0004",
+        "teaches": ["warden gate", "deterministic denial"],
+        "invariant": "System must be able to say NO deterministically and explain why.",
+        "minRuns": [
+          {
+            "name": "Consul Node Proto self-test",
+            "cwd": "$HAPA_CONSUL_NODE_PROTO_ROOT",
+            "cmd": "make test"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "warden",
+          "name": "Warden",
+          "status": "success",
+          "output": {
+            "passSignals": ["exit code 0", "self_test_report.json.status == PASS"]
+          }
+        }
+      ],
+      "assets": [],
+      "outputs": {
+        "tags": ["warden", "policy", "consul_node_proto"],
+        "source": "$HAPA_OVERWATCH_ROOT/ecosystem/TEST_CARD_DECK.md#tc-0004-the-warden"
+      }
+    }
+  },
+  {
+    "id": "tc-0005-river",
+    "kind": "media",
+    "title": "TC-0005 — The River",
+    "subtitle": "Append-only task/event logs",
+    "createdAt": 1735890600000,
+    "bundle": {
+      "version": "1.0",
+      "kind": "media",
+      "createdAt": 1735890600000,
+      "inputs": {
+        "cardId": "TC-0005",
+        "teaches": ["append-only logs", "roll the tapes"],
+        "invariant": "Long-running work leaves durable traces; no silent overwrites.",
+        "minRuns": [
+          {
+            "name": "Consul Node Proto smoke (includes river tick)",
+            "cwd": "$HAPA_CONSUL_NODE_PROTO_ROOT",
+            "cmd": "make smoke"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "river",
+          "name": "River",
+          "status": "success",
+          "output": {
+            "notes": "Smoke test exercises add-task + river-tick."
+          }
+        }
+      ],
+      "assets": [],
+      "outputs": {
+        "tags": ["river", "append_only", "consul_node_proto"],
+        "source": "$HAPA_OVERWATCH_ROOT/ecosystem/TEST_CARD_DECK.md#tc-0005-the-river"
+      }
+    }
+  },
+  {
+    "id": "tc-0006-lighthouse",
+    "kind": "media",
+    "title": "TC-0006 — The Lighthouse",
+    "subtitle": "Stable capabilities contract",
+    "createdAt": 1735890600000,
+    "bundle": {
+      "version": "1.0",
+      "kind": "media",
+      "createdAt": 1735890600000,
+      "inputs": {
+        "cardId": "TC-0006",
+        "teaches": ["capabilities", "versioned contracts"],
+        "invariant": "Capability discovery is explicit and versioned (api_version everywhere).",
+        "minRuns": [
+          {
+            "name": "Media hub capabilities",
+            "cwd": "$HAPA_MLX_STATION_ROOT",
+            "cmd": "python -m hapa_media_node capabilities --base-url http://127.0.0.1:8723 --token <TOKEN>"
+          },
+          {
+            "name": "LLaDA smoke-test",
+            "cwd": "$HAPA_LLADA_NODE_ROOT",
+            "cmd": "./hapa-llada-node smoke-test --base-url http://127.0.0.1:8085 --token <TOKEN>"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "caps",
+          "name": "Capabilities",
+          "status": "success",
+          "output": {
+            "passSignals": ["api_version present", "service present"]
+          }
+        }
+      ],
+      "assets": [],
+      "outputs": {
+        "tags": ["capabilities", "contracts", "silicon_nexus"],
+        "source": "$HAPA_OVERWATCH_ROOT/ecosystem/TEST_CARD_DECK.md#tc-0006-the-lighthouse"
+      }
+    }
+  },
+  {
+    "id": "tc-0007-metronome-pulse",
+    "kind": "media",
+    "title": "TC-0007 — The Metronome (Pulse)",
+    "subtitle": "Offline-first determinism + export artifacts",
+    "createdAt": 1735890600000,
+    "bundle": {
+      "version": "1.0",
+      "kind": "media",
+      "createdAt": 1735890600000,
+      "inputs": {
+        "cardId": "TC-0007",
+        "teaches": ["spines", "export/handoff"],
+        "invariant": "Keep it green; parity tests are the contract.",
+        "minRuns": [
+          {
+            "name": "Cultivation suite tests",
+            "cwd": "$HAPA_CULTIVATION_SUITE_ROOT",
+            "cmd": "npm test"
+          },
+          {
+            "name": "Capsule packaging",
+            "cwd": "$HAPA_CULTIVATION_SUITE_ROOT",
+            "cmd": "npm run build:zip"
+          }
+        ]
+      },
+      "steps": [
+        {
+          "id": "pulse",
+          "name": "Pulse",
+          "status": "success",
+          "output": {
+            "notes": "Targets acceptance criteria: deterministic build + portable artifacts."
+          }
+        }
+      ],
+      "assets": [],
+      "outputs": {
+        "tags": ["pulse", "capsules", "parity_tests"],
+        "source": "$HAPA_OVERWATCH_ROOT/ecosystem/TEST_CARD_DECK.md#tc-0007-the-metronome-pulse"
+      }
+    }
+  }
+]
