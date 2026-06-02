@@ -55,7 +55,7 @@ In practice, “Hapa” is a constellation of small local nodes (FastAPI/Node/El
 
 This workspace is effectively the *pre-release Hapa lab*. The authoritative “manual” is:
 
-- `Desktop/.Overwatch/`
+- `${HAPA_DESKTOP_ROOT}/.Overwatch/`
 
 And the active node ecosystem includes (representative, not exhaustive):
 
