@@ -180,15 +180,15 @@ Curated operations knowledgebase for the Hapa multi-repo ecosystem: inventory, s
 
 ### Related Hapa nodes
 
-- [Hapa AG / Dev Proto]($HAPA_DEV_PROTO_ROOT) — Primary local-first app; many nodes feed it cards, assets, chat, debug, or projection data.
-- [Hapa Worldbuilding Wiki]($HAPA_WIKI_ROOT) — Canonical Markdown graph for lore, nodes, names, cards, systems, and provenance.
-- [Hapa Telemetry Node]($HAPA_TELEMETRY_NODE_ROOT) — Discovery/monitoring hub for node health, capabilities, launchers, and relationships.
-- [Hapa Keys Node]($HAPA_KEYS_NODE_ROOT) — Local key vault used by authenticated nodes and tools.
-- [Hapa Lore Node]($HAPA_LORE_NODE_ROOT) — Chronicle/canon service for daily progress, lore, and searchable wisdom.
-- [Hapa Anvil Node]($HAPA_ANVIL_NODE_ROOT) — Card standardization/evaluation/forge node for turning raw card ideas into usable artifacts.
-- [Hapa Janus World Node]($HAPA_JANUS_WORLD_NODE_ROOT) — World-state truth kernel and event tape for Janus/desktop simulation work.
-- [Hapa MLX Station]($HAPA_MLX_STATION_ROOT) — Apple Silicon media-generation station that produces visual/audio assets for cards, wiki, and production runs.
-- [Hapa Lance Node]($HAPA_LANCE_NODE_ROOT) — Local indexing/projection layer for cards, wiki chunks, embeddings, and multimodal records.
+- [Hapa AG / Dev Proto](https://github.com/calderwong/hapa-dev-proto-private) — Primary local-first app; many nodes feed it cards, assets, chat, debug, or projection data.
+- [Hapa Worldbuilding Wiki](https://github.com/calderwong/hapa-worldbuilding-wiki) — Canonical Markdown graph for lore, nodes, names, cards, systems, and provenance.
+- [Hapa Telemetry Node](https://github.com/calderwong/hapa-telemetry-node) — Discovery/monitoring hub for node health, capabilities, launchers, and relationships.
+- [Hapa Keys Node](https://github.com/calderwong/hapa-keys-node) — Local key vault used by authenticated nodes and tools.
+- [Hapa Lore Node](https://github.com/calderwong/hapa-lore-node) — Chronicle/canon service for daily progress, lore, and searchable wisdom.
+- [Hapa Anvil Node](https://github.com/calderwong/hapa-anvil-node) — Card standardization/evaluation/forge node for turning raw card ideas into usable artifacts.
+- [Hapa Janus World Node](https://github.com/calderwong/hapa-janus-world-node) — World-state truth kernel and event tape for Janus/desktop simulation work.
+- [Hapa MLX Station](https://github.com/calderwong/hapa-mlx-station) — Apple Silicon media-generation station that produces visual/audio assets for cards, wiki, and production runs.
+- [Hapa Lance Node](https://github.com/calderwong/hapa-lance-node) — Local indexing/projection layer for cards, wiki chunks, embeddings, and multimodal records.
 
 ### Operating contract
 
