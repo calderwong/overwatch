@@ -1,9 +1,16 @@
 # Git Umbrella Protocol — .Overwatch as umbrella superproject (submodules)
 
 **Maintainer:** Overwatch (Cascade)
-**Last updated:** 2026-01-03
+**Last updated:** 2026-07-13
 
 This protocol defines how the workspace ecosystem is tracked under a single Git umbrella while keeping each node as an independent repo.
+
+## Mandatory new-app rule
+
+- Whenever an agent picks up, resumes, or receives a handoff for a new application build, it must first re-read `$HAPA_FRONT_DOOR_ROOT/docs/HAPA_PROTOCOL_STANDARDS.md` and record that review.
+- Every new standalone application must be initialized as its own Git repository at the app root before implementation files are created.
+- If an app intentionally lives inside a monorepo, verify that it is tracked by that repository before implementation begins; do not create an accidental nested repository.
+- Record the verified repository root in the task, handoff, or board evidence.
 
 ## Goals
 
